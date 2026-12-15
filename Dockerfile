@@ -1,5 +1,5 @@
 # Pinned by tag and multi-arch index digest; bump both to upgrade.
-FROM ghcr.io/open-webui/open-webui:v0.13.0@sha256:2272b0fb7c8783a016bcc179abb467cfa34590c99c5e6560fe0e9155b4820a09
+FROM ghcr.io/open-webui/open-webui:v0.14.0@sha256:91698f9fdb11b70a07db780f95a1d4dd06ffdfa36a0830424bb0ff4312e12c10
 
 # mitmproxy fronts the Bifrost gateway's service interface as a local OpenAI
 # endpoint (see openhost_bifrost_proxy.py). Use the standalone binary so it
